@@ -16,7 +16,7 @@ body{margin:0;background:var(--ivory);color:var(--ink);font:19px/1.65 "EB Garamo
 h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.08;margin:0}
 a{color:inherit}
 .wrap{max-width:1160px;margin:0 auto;padding:0 28px}
-.sc{font-family:"EB Garamond",serif;font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.sc{font-family:"EB Garamond",serif;font-size:13px;letter-spacing:.24em;margin-right:-.24em;text-transform:uppercase;color:var(--gold)}
 .orn{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gold);margin:22px auto}
 .orn i{display:block;width:70px;height:1px;background:currentColor}
 .orn b{width:7px;height:7px;transform:rotate(45deg);border:1px solid currentColor}
@@ -131,24 +131,27 @@ section{padding:110px 0}
 .ex article{padding:40px 34px 44px;text-align:center}
 .ex article+article{border-left:1px solid var(--rule)}
 .ex svg{width:120px;height:auto;display:block;margin:0 auto 18px}
-.ex .num{font-family:"Cormorant Garamond",serif;font-size:18px;letter-spacing:.3em;color:var(--gold)}
+.ex .num{font-family:"Cormorant Garamond",serif;font-size:18px;letter-spacing:.3em;padding-left:.3em;color:var(--gold)}
 .ex h3{font-size:32px;margin:6px 0 4px;color:var(--green)}
 .ex .sc{display:block;margin-bottom:14px}
 .ex p{margin:0 auto;color:var(--mute);font-size:18px;max-width:30ch}
 @media(max-width:860px){.ex{grid-template-columns:minmax(0,1fr)}.ex article+article{border-left:0;border-top:1px solid var(--rule)}}
 </style>
 <style>
-.ap .wrap:first-child{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:64px;align-items:start}
-.ap h2{font-size:clamp(38px,4.6vw,58px)}
+.ap{text-align:center}
+.ap h2{font-size:clamp(38px,4.6vw,58px);max-width:20ch;margin:0 auto}
 .ap h2 em{color:var(--gold)}
-.ap .q{font-family:"Cormorant Garamond",serif;font-size:26px;line-height:1.35;font-style:italic;color:var(--green);border-left:1px solid var(--gold);padding-left:24px;margin:0 0 26px}
-.ap p{color:var(--mute);margin:0 0 16px}
-@media(max-width:860px){.ap .wrap:first-child{grid-template-columns:minmax(0,1fr);gap:24px}}
+.ap .q{font-family:"Cormorant Garamond",serif;font-size:27px;line-height:1.35;font-style:italic;color:var(--green);max-width:40ch;margin:0 auto 26px}
+.ap .body{max-width:62ch;margin:0 auto}
+.ap .body p{color:var(--mute);margin:0 0 16px}
 </style>
 <section class="ap" id="approach"><div class="wrap">
-  <div><p class="sc" style="margin:0 0 14px">Investment approach</p><h2>Multiple exits, so every deal gets its <em>best outcome.</em></h2></div>
-  <div>
-    <p class="q">Because we aren't tied to a single strategy, we can buy properties other investors pass on and pay more for the ones they want.</p>
+  <p class="sc" style="margin:0">Investment approach</p>
+  <div class="orn"><i></i><b></b><i></i></div>
+  <h2>Multiple exits, so every deal gets its <em>best outcome.</em></h2>
+  <div class="orn"><i></i><b></b><i></i></div>
+  <p class="q">Because we aren't tied to a single strategy, we can buy properties other investors pass on and pay more for the ones they want.</p>
+  <div class="body">
     <p>Each acquisition is underwritten on its own numbers and matched to the exit that creates the most value, so we can offer sellers the strongest price and give our capital partners the best return.</p>
     <p>In full transparency, that includes wholesaling to our network of investor partners when it's the better outcome.</p>
   </div>
