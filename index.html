@@ -127,18 +127,15 @@ section{padding:110px 0}
 </div></section>
 
 <style>
-.strip{margin-top:72px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.track{display:flex;gap:28px;width:max-content;animation:slide 38s linear infinite}
-.strip:hover .track,.strip:focus-within .track{animation-play-state:paused}
-@keyframes slide{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 14px))}}
-.card{flex:0 0 340px;background:#fbf8f1;border:1px solid var(--rule)}
-.card .pic{background:var(--green);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center}
-.card .pic svg{width:74%;height:auto}
-.card .txt{padding:24px 26px 28px}
-.card h3{font-size:30px;margin:8px 0 10px}
-.card p{margin:0;color:var(--mute);font-size:18px}
-@media(max-width:600px){.card{flex-basis:280px}}
-@media (prefers-reduced-motion:reduce){.strip{-webkit-mask-image:none;mask-image:none;overflow-x:auto}.track{animation:none}}
+.ex{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:76px;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold)}
+.ex article{padding:40px 34px 44px;text-align:center}
+.ex article+article{border-left:1px solid var(--rule)}
+.ex svg{width:120px;height:auto;display:block;margin:0 auto 18px}
+.ex .num{font-family:"Cormorant Garamond",serif;font-size:18px;letter-spacing:.3em;color:var(--gold)}
+.ex h3{font-size:32px;margin:6px 0 4px;color:var(--green)}
+.ex .sc{display:block;margin-bottom:14px}
+.ex p{margin:0 auto;color:var(--mute);font-size:18px;max-width:30ch}
+@media(max-width:860px){.ex{grid-template-columns:minmax(0,1fr)}.ex article+article{border-left:0;border-top:1px solid var(--rule)}}
 </style>
 <style>
 .ap .wrap:first-child{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:64px;align-items:start}
@@ -157,32 +154,11 @@ section{padding:110px 0}
   </div>
 </div>
 <div class="wrap">
-  <div class="strip" aria-label="Our strategies"><div class="track">
-    <article class="card">
-      <div class="pic"><svg viewBox="0 0 240 170" fill="none" stroke="#c9ad7a" stroke-width="1.4" aria-hidden="true"><path d="M40 150V80l60-44 60 44v70z"/><path d="M28 88l72-54 72 54" stroke-width="2"/><path d="M84 150v-40h32v40"/><path d="M56 92h22v22H56zM122 92h22v22h-22z"/><path d="M176 150V40M206 150V40M176 60h30M176 90h30M176 120h30M170 150h44"/><path d="M20 150h200"/></svg></div>
-      <div class="txt"><p class="sc" style="margin:0">Value-add</p><h3>Fix and flip</h3><p>Properties that need work, renovated by our contractor partners and returned to the market.</p></div>
-    </article>
-    <article class="card">
-      <div class="pic"><svg viewBox="0 0 240 170" fill="none" stroke="#c9ad7a" stroke-width="1.4" aria-hidden="true"><path d="M40 150V62h160v88"/><path d="M30 62h180l-14-24H44z" stroke-width="2"/><path d="M120 62v88" stroke-width="1"/><path d="M58 80h20v24H58zM92 80h20v24H92zM128 80h20v24h-20zM162 80h20v24h-20z"/><path d="M70 150v-30h20v30M150 150v-30h20v30"/><path d="M20 150h200"/></svg></div>
-      <div class="txt"><p class="sc" style="margin:0">Cash flow</p><h3>Buy and hold</h3><p>Single family and multifamily rentals held for long-term income where the cash flow supports it.</p></div>
-    </article>
-    <article class="card">
-      <div class="pic"><svg viewBox="0 0 240 170" fill="none" stroke="#c9ad7a" stroke-width="1.4" aria-hidden="true"><path d="M30 150V96l34-26 34 26v54M142 150V96l34-26 34 26v54"/><path d="M22 102l42-32 42 32M134 102l42-32 42 32" stroke-width="2"/><path d="M54 150v-24h20v24M166 150v-24h20v24"/><path d="M104 60c12-14 20-14 32 0M132 52l4 8-9 1" stroke-width="1.6"/><path d="M20 150h200"/></svg></div>
-      <div class="txt"><p class="sc" style="margin:0">Partner network</p><h3>Wholesale</h3><p>Assignments to vetted investor partners when a project fits their business better than ours.</p></div>
-    </article>
-    <article class="card" aria-hidden="true">
-      <div class="pic"><svg viewBox="0 0 240 170" fill="none" stroke="#c9ad7a" stroke-width="1.4" aria-hidden="true"><path d="M40 150V80l60-44 60 44v70z"/><path d="M28 88l72-54 72 54" stroke-width="2"/><path d="M84 150v-40h32v40"/><path d="M56 92h22v22H56zM122 92h22v22h-22z"/><path d="M176 150V40M206 150V40M176 60h30M176 90h30M176 120h30M170 150h44"/><path d="M20 150h200"/></svg></div>
-      <div class="txt"><p class="sc" style="margin:0">Value-add</p><h3>Fix and flip</h3><p>Properties that need work, renovated by our contractor partners and returned to the market.</p></div>
-    </article>
-    <article class="card" aria-hidden="true">
-      <div class="pic"><svg viewBox="0 0 240 170" fill="none" stroke="#c9ad7a" stroke-width="1.4" aria-hidden="true"><path d="M40 150V62h160v88"/><path d="M30 62h180l-14-24H44z" stroke-width="2"/><path d="M120 62v88" stroke-width="1"/><path d="M58 80h20v24H58zM92 80h20v24H92zM128 80h20v24h-20zM162 80h20v24h-20z"/><path d="M70 150v-30h20v30M150 150v-30h20v30"/><path d="M20 150h200"/></svg></div>
-      <div class="txt"><p class="sc" style="margin:0">Cash flow</p><h3>Buy and hold</h3><p>Single family and multifamily rentals held for long-term income where the cash flow supports it.</p></div>
-    </article>
-    <article class="card" aria-hidden="true">
-      <div class="pic"><svg viewBox="0 0 240 170" fill="none" stroke="#c9ad7a" stroke-width="1.4" aria-hidden="true"><path d="M30 150V96l34-26 34 26v54M142 150V96l34-26 34 26v54"/><path d="M22 102l42-32 42 32M134 102l42-32 42 32" stroke-width="2"/><path d="M54 150v-24h20v24M166 150v-24h20v24"/><path d="M104 60c12-14 20-14 32 0M132 52l4 8-9 1" stroke-width="1.6"/><path d="M20 150h200"/></svg></div>
-      <div class="txt"><p class="sc" style="margin:0">Partner network</p><h3>Wholesale</h3><p>Assignments to vetted investor partners when a project fits their business better than ours.</p></div>
-    </article>
-  </div></div>
+  <div class="ex">
+    <article><svg viewBox="0 0 240 170" fill="none" stroke="#a8894f" stroke-width="1.4" aria-hidden="true"><path d="M40 150V80l60-44 60 44v70z"/><path d="M28 88l72-54 72 54" stroke-width="2"/><path d="M84 150v-40h32v40"/><path d="M56 92h22v22H56zM122 92h22v22h-22z"/><path d="M176 150V40M206 150V40M176 60h30M176 90h30M176 120h30M170 150h44"/><path d="M20 150h200"/></svg><div class="num">I</div><h3>Fix and flip</h3><span class="sc">Value-add</span><p>Properties that need work, renovated by our contractor partners and returned to the market.</p></article>
+    <article><svg viewBox="0 0 240 170" fill="none" stroke="#a8894f" stroke-width="1.4" aria-hidden="true"><path d="M40 150V62h160v88"/><path d="M30 62h180l-14-24H44z" stroke-width="2"/><path d="M120 62v88" stroke-width="1"/><path d="M58 80h20v24H58zM92 80h20v24H92zM128 80h20v24h-20zM162 80h20v24h-20z"/><path d="M70 150v-30h20v30M150 150v-30h20v30"/><path d="M20 150h200"/></svg><div class="num">II</div><h3>Buy and hold</h3><span class="sc">Cash flow</span><p>Single family and multifamily rentals held for long-term income where the cash flow supports it.</p></article>
+    <article><svg viewBox="0 0 240 170" fill="none" stroke="#a8894f" stroke-width="1.4" aria-hidden="true"><path d="M30 150V96l34-26 34 26v54M142 150V96l34-26 34 26v54"/><path d="M22 102l42-32 42 32M134 102l42-32 42 32" stroke-width="2"/><path d="M54 150v-24h20v24M166 150v-24h20v24"/><path d="M104 60c12-14 20-14 32 0M132 52l4 8-9 1" stroke-width="1.6"/><path d="M20 150h200"/></svg><div class="num">III</div><h3>Wholesale</h3><span class="sc">Partner network</span><p>Assignments to vetted investor partners when a project fits their business better than ours.</p></article>
+  </div>
 </div></section>
 
 <style>
