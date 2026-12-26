@@ -38,7 +38,19 @@ section{padding:110px 0}
 .nav a:hover{color:var(--goldl)}
 .cta{font-size:13px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;color:var(--ivory);border:1px solid var(--gold);padding:11px 20px;white-space:nowrap}
 .cta:hover{background:var(--gold);color:var(--deep)}
-@media(max-width:960px){.nav{display:none}}
+.burger{display:none;width:44px;height:44px;border:1px solid #3d5a4b;background:transparent;color:var(--ivory);cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.burger i{display:block;width:20px;height:1px;background:currentColor;transition:transform .2s,opacity .2s}
+.burger[aria-expanded="true"] i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] i:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.burger:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.menu{display:none;background:var(--deep);border-top:1px solid #2c4a3e}
+.menu.open{display:block}
+.menu a{display:block;padding:16px 28px;font-size:15px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;color:#d9d2c2;border-bottom:1px solid #22392f}
+.menu a:hover{color:var(--goldl)}
+.menu a.c{color:var(--goldl)}
+@media(max-width:960px){.nav{display:none}.burger{display:flex}}
+@media(min-width:961px){.menu{display:none!important}}
 @media(max-width:700px){.top .cta{display:none}}
 </style>
 <header class="top"><div class="wrap">
@@ -48,7 +60,10 @@ section{padding:110px 0}
   </a>
   <nav class="nav"><a href="#about">The firm</a><a href="#approach">Approach</a><a href="#markets">Markets</a><a href="#capital">Capital partners</a></nav>
   <a class="cta" href="#contact">Contact us</a>
-</div></header>
+  <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+</div>
+<nav class="menu" id="menu" aria-label="Mobile menu"><a href="#about">The firm</a><a href="#approach">Approach</a><a href="#markets">Markets</a><a href="#capital">Capital partners</a><a class="c" href="#contact">Contact us</a></nav>
+</header>
 
 <style>
 .hero{background:var(--green);color:var(--ivory);padding:0;position:relative;overflow:hidden}
@@ -252,5 +267,14 @@ footer p{margin:6px 0;letter-spacing:.06em}
   <p>© 2026 Buhain Group LLC. All rights reserved.</p>
 </div></footer>
 
+<script>
+{
+  const b=document.getElementById('burger'),m=document.getElementById('menu');
+  const set=o=>{m.classList.toggle('open',o);b.setAttribute('aria-expanded',o)};
+  b.addEventListener('click',()=>set(!m.classList.contains('open')));
+  m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>set(false)));
+  addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});
+}
+</script>
 </body>
 </html>
